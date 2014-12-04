@@ -4,7 +4,9 @@ First check the soa logs and identify which composite is causing the problem
 Download and copy the ShareSoaInfraPartition.ear file to $MWHOME/Oracle_SOA/common/bin
 
 Execute:
+
 `$MWHOME/Oracle_SOA/common/bin/wlst.sh`
+
 `connect()`
 
 Provide username, password and server URL.
@@ -20,11 +22,15 @@ A deployed-composites folder will be created at "toLocation" path with deployed-
 Delete the composite which is causing the problem from deployed-composites.xml and save the file.
 for example Followup composite like below:
 
-<composite-series name="default/Followup" default="default/Followup!1.0">
-<composite-revision dn="default/Followup!1.0" state="on" mode="active" location="dc/soa_1ab4a4db-5a27-435c-93de-1cd5bed3c52c">
-<composite dn="default/Followup!1.0*soa_1ab4a4db-5a27-435c-93de-1cd5bed3c52c" deployedTime="2014-12-03T10:47:00.796+08:00"/>
-</composite-revision>
-</composite-series>
+`<composite-series name="default/Followup" default="default/Followup!1.0">`
+
+`<composite-revision dn="default/Followup!1.0" state="on" mode="active" location="dc/soa_1ab4a4db-5a27-435c-93de-1cd5bed3c52c">`
+
+`<composite dn="default/Followup!1.0*soa_1ab4a4db-5a27-435c-93de-1cd5bed3c52c" deployedTime="2014-12-03T10:47:00.796+08:00"/>`
+
+`</composite-revision>`
+
+`</composite-series>`
 
 Run the below command by changing the "fromLocation" (this should be the same location as previous).
 `importMetadata(application='ShareSoaInfraPartition',server='AdminServer',fromLocation='/fmw11g/fmw1115 /Middleware',docs='/deployed-composites/deployed-composites.xml')`
