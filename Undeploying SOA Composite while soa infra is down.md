@@ -1,7 +1,7 @@
 The below steps will help you to un-deploy the SOA composites when the soa-infra application is down.
 First check the soa logs and identify which composite is causing the problem
 
-Download and copy the ShareSoaInfraPartition.ear file to $MWHOME/Oracle_SOA/common/bin
+Download and copy the ShareSoaInfraPartition.ear from the FileRepo to $MWHOME/Oracle_SOA/common/bin
 
 Execute:
 
