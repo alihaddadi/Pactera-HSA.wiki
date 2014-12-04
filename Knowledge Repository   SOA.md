@@ -25,7 +25,7 @@ for example Followup composite like below:
 </composite-revision>
 </composite-series></composite-series> 
 
-8. Now run the below command by changing the "fromLocation" (this should be the same location as previous)
+8. Run the below command by changing the "fromLocation" (this should be the same location as previous)
 importMetadata(application='ShareSoaInfraPartition',server='AdminServer',fromLocation='/fmw11g/fmw1115/Middleware',docs='/deployed-composites/deployed-composites.xml')
 
-9.Now bounce your server and the composite will not be deployed by SOA when it comes up and hence that should bring your soa-infra up.
+9. Now bounce your server and the composite will not be deployed by SOA when it comes up and hence that should bring your soa-infra up.
