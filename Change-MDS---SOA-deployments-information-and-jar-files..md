@@ -8,3 +8,5 @@ In em, Go to:
     - To replace the SCA jar file, simply replace the existing one with another version.
 
 4- Zip the MDS package and use the import function to import the settings back to soa-infra.
+
+Another simple way to change soa composite deployment information is using the method described in the earlier post
