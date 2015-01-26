@@ -9,4 +9,4 @@ In em, Go to:
 
 4- Zip the MDS package and use the import function to import the settings back to soa-infra.
 
-Another simple way to change soa composite deployment information is using the method described in the earlier post
+Another simple way to change soa composite deployment information is using the method described in the [earlier post](https://github.com/alihaddadi/Pactera-HSA/wiki/Change-MDS---SOA-deployments-information-and-jar-files.).
